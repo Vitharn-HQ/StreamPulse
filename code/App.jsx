@@ -6,11 +6,11 @@ function App() {
   const [metrics, setMetrics] = useState({ viewers: 12400, engagement: 0.88, risk: "Low" });
 
   return (
-    <div className="min-h-screen bg-[#020202] text-slate-400 p-8 font-sans overflow-hidden">
+    <div className="min-h-screen bg-[#020202] text-slate-400 p-4 sm:p-8 font-sans overflow-hidden relative">
       {/* Background Pulse */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-red-600/5 rounded-full blur-[160px] animate-pulse"></div>
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[800px] aspect-square pointer-events-none bg-red-600/5 rounded-full blur-[160px] animate-pulse"></div>
 
-      <header className="flex justify-between items-center mb-16 max-w-7xl mx-auto w-full relative z-10">
+      <header className="flex flex-col items-start sm:flex-row sm:items-center gap-4 justify-between mb-8 sm:mb-16 max-w-7xl mx-auto w-full relative z-10">
         <div className="flex items-center gap-3">
           <div className="w-12 h-12 bg-red-600 rounded-2xl flex items-center justify-center shadow-lg shadow-red-600/30">
             <Tv className="text-white" size={28} />
@@ -28,22 +28,22 @@ function App() {
       </header>
 
       <main className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-4 gap-8 relative z-10">
-        <div className="lg:col-span-3 space-y-8">
-          <div className="glass-card p-10 border-red-500/10 min-h-[500px] flex flex-col">
-            <div className="flex justify-between items-center mb-12">
+        <div className="lg:col-span-3 space-y-8 min-w-0">
+          <div className="glass-card p-4 sm:p-10 border-red-500/10 min-h-[350px] sm:min-h-[500px] flex flex-col">
+            <div className="flex flex-wrap gap-3 justify-between items-center mb-6 sm:mb-12">
               <h3 className="font-bold text-lg text-white">Engagement Intensity</h3>
               <div className="flex gap-4 text-[10px] font-bold text-slate-500 uppercase">
                 <span className="flex items-center gap-1"><div className="w-2 h-2 bg-red-500 rounded-full"></div> Retention</span>
                 <span className="flex items-center gap-1"><div className="w-2 h-2 bg-slate-700 rounded-full"></div> Baseline</span>
               </div>
             </div>
-            <div className="flex-1 flex items-end gap-2 px-2">
+            <div className="flex-1 flex items-end gap-[2px] sm:gap-2 px-1 sm:px-2 min-w-0">
               {Array.from({ length: 40 }).map((_, i) => (
                 <motion.div 
                   key={i}
                   initial={{ height: 0 }}
                   animate={{ height: `${30 + Math.random() * 60}%` }}
-                  className="flex-1 bg-gradient-to-t from-red-900/40 to-red-600 rounded-t-sm"
+                  className="flex-1 min-w-0 bg-gradient-to-t from-red-900/40 to-red-600 rounded-t-sm"
                 ></motion.div>
               ))}
             </div>
