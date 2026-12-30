@@ -1,4 +1,7 @@
 # StreamPulse | Media Analytics
+
+> **Research prototype — not production ready.** Hard-coded and random sample audience metrics; no streaming-provider integration or validated churn model. Demonstration only; not a production service. Original feature descriptions below are aspirations rather than verified capabilities. See [audit notes](docs/AUDIT-2026-12-30.md).
+
 > A Vitarn-HQ Project Factory Production
 
 ![Media Dashboard](https://img.shields.io/badge/UI-Red_Cyber_Pro-red)
